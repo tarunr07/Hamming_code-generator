@@ -1,0 +1,15 @@
+# Ignore the messy Vivado folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.str/
+.Xil/
+
+# Ignore temporary build files
+*.jou
+*.log
+*.pb
+*.dcp
+*.bit
